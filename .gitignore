@@ -1,0 +1,15 @@
+# scans and trained models: too big, and the scans belong to the dataset's authors
+*.zip
+*.pt
+data/raw/
+data/results/
+saved/
+*.jpg
+*.jpeg
+*.dcm
+
+# secrets, Python and macOS files
+.env
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
